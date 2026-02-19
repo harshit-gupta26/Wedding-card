@@ -1,0 +1,666 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0%;
+  }
+  50% {
+    background-position: 100%;
+  }
+  100% {
+    background-position: 0%;
+  }
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("https://images.unsplash.com/photo-1522673607200-164d1b6ce486")
+      no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  animation: fadeIn 2s ease-in;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-family: "Great Vibes", cursive;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 1.2rem;
+}
+
+/* COUNTDOWN */
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.countdown div {
+  background: white;
+  color: black;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* SECTION */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  font-family: "Great Vibes";
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+/* DETAILS */
+.details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* .card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 280px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  } */
+.card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 15px;
+  padding: 20px;
+  width: 280px;
+  color: #000;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+  transition: 0.4s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* MAP */
+iframe {
+  width: 100%;
+  height: 300px;
+  border-radius: 15px;
+  border: none;
+}
+
+/* BUTTON */
+button {
+  background: #e91e63;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #c2185b;
+}
+
+/* MUSIC BUTTON */
+.music-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #f8d7da;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade {
+  animation: fadeIn 1.5s ease-in;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+/* RSVP UI */
+.rsvp-section {
+  background: linear-gradient(to right, #fff0f5, #ffe4e1);
+}
+
+.rsvp-container {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* INPUT STYLE */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f9f9f9;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.input-group span {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  width: 100%;
+  background: transparent;
+}
+
+/* BUTTONS */
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(45deg, #ff4081, #e91e63);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+
+/* DIVIDER */
+.divider {
+  text-align: center;
+  margin: 15px 0;
+  font-weight: bold;
+  color: #999;
+}
+
+/* WHATSAPP BUTTON */
+.btn-whatsapp {
+  width: 100%;
+  padding: 12px;
+  background: #25d366;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+  transform: scale(1.05);
+}
+
+/* LOVE STORY TIMELINE */
+.timeline {
+  max-width: 600px;
+  margin: auto;
+  position: relative;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 4px;
+  height: 100%;
+  background: #e91e63;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  background: white;
+  padding: 15px 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  width: 45%;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-item:nth-child(odd) {
+  left: 0;
+}
+
+.timeline-item:nth-child(even) {
+  left: 55%;
+}
+
+.timeline-item::after {
+  content: "";
+  position: absolute;
+  top: 20px;
+  width: 15px;
+  height: 15px;
+  background: #e91e63;
+  border-radius: 50%;
+}
+
+.timeline-item:nth-child(odd)::after {
+  right: -8px;
+}
+
+.timeline-item:nth-child(even)::after {
+  left: -8px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 10px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    left: 0 !important;
+    padding-left: 30px;
+  }
+
+  .timeline-item::after {
+    left: 2px !important;
+  }
+}
+
+/* 💌 POPUP */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  animation: fadeIn 1s ease;
+}
+
+.popup-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  animation: scaleUp 0.6s ease;
+  position: relative;
+}
+
+.popup-card h1 {
+  font-family: "Great Vibes";
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+.popup-card p {
+  margin: 10px 0;
+}
+
+.popup-details {
+  margin: 15px 0;
+  font-size: 1rem;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* ANIMATION */
+@keyframes scaleUp {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 📸 IMAGE PREVIEW */
+.image-preview {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.5s ease;
+}
+
+.image-preview img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 15px;
+  animation: scaleUp 0.4s ease;
+}
+
+.close-preview {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 25px;
+  color: white;
+  cursor: pointer;
+}
+
+.image-preview {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.8);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.image-preview img {
+  max-width: 85%;
+  max-height: 85%;
+  border-radius: 15px;
+  animation: zoomIn 0.4s ease;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Close Button */
+.close-preview {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Navigation Buttons */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 35px;
+  color: white;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.prev {
+  left: 20px;
+}
+.next {
+  right: 20px;
+}
+
+/* 🌙 DARK MODE BUTTON */
+.dark-toggle {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 12px;
+  border-radius: 50%;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+.dark-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* 🌙 DARK THEME */
+.dark-mode {
+  background: #121212;
+  color: #f5f5f5;
+}
+
+.dark-mode .card,
+.dark-mode .rsvp-container,
+.dark-mode .timeline-item,
+.dark-mode .popup-card {
+  background: #1e1e1e;
+  color: white;
+}
+
+.dark-mode footer {
+  background: #1a1a1a;
+}
+
+.dark-mode .countdown div {
+  background: #1e1e1e;
+  color: white;
+}
+
+.dark-mode input {
+  color: white;
+}
+
+.dark-mode .input-group {
+  background: #2a2a2a;
+}
+
+.petal {
+  position: fixed;
+  top: -10px;
+  font-size: 20px;
+  animation: fall linear infinite;
+  z-index: 999;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
+
+.cursor-glow {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(255, 105, 180, 0.6);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+}
+
+.our-story {
+  text-align: center;
+}
+
+.story-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.story-card {
+  max-width: 200px;
+}
+
+.story-card img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.story-card h3 {
+  margin-top: 10px;
+  font-family: "Great Vibes", cursive;
+  font-size: 24px;
+}
+
+.story-card p {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+.heart {
+  font-size: 30px;
+  animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+}
+
+.story-text {
+  margin-top: 30px;
+  font-size: 16px;
+  color: #555;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+.timeline-item {
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.timeline-item:hover {
+  transform: translateX(5px);
+}
+
+.timeline-item h3 {
+  margin-bottom: 5px;
+}
+.timeline-item {
+  border-left: 4px solid gold;
+}
+/* 💛 HALDI - Yellow Theme */
+.timeline-item:nth-child(2) {
+  background: #fff9e6;
+  border-left: 5px solid #ffd700;
+}
+
+/* 🌿 MEHENDI - Green Touch */
+.timeline-item:nth-child(3) {
+  background: #f0fff4;
+  border-left: 5px solid #38a169;
+}
+
+/* 🎶 SANGEET - Glow Effect */
+.timeline-item:nth-child(4) {
+  background: #f5f0ff;
+  border-left: 5px solid #9f7aea;
+  box-shadow: 0 0 15px rgba(159, 122, 234, 0.4);
+}
+
+/* 💖 WEDDING - Royal Highlight */
+.timeline-item:nth-child(5) {
+  background: linear-gradient(135deg, #fff5ec, #ffe4d6);
+  border-left: 5px solid gold;
+  box-shadow: 0 5px 20px rgba(255, 215, 0, 0.4);
+}
+
+/* ✨ Hover Glow for all */
+.timeline-item:hover {
+  transform: scale(1.03);
+}
+.timeline-item {
+  transition: all 0.4s ease;
+}

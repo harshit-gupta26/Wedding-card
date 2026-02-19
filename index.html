@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wedding Invitation</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="cursor-glow"></div>
+
+    <!-- 🎵 MUSIC -->
+    <audio id="music" loop>
+      <!-- <source
+        src="https://www.bensound.com/bensound-music/bensound-romantic.mp3"
+      /> -->
+      <source src="song1.mp3" />
+    </audio>
+    <button class="music-btn" onclick="toggleMusic()">🎵</button>
+    <button class="dark-toggle" onclick="toggleDarkMode()">🌙</button>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1>Rahul ❤️ Priya</h1>
+
+        <p>We are getting married!</p>
+
+        <div class="countdown">
+          <div><span id="days">00</span><br />Days</div>
+          <div><span id="hours">00</span><br />Hours</div>
+          <div><span id="minutes">00</span><br />Minutes</div>
+          <div><span id="seconds">00</span><br />Seconds</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILS -->
+    <section class="section fade">
+      <h2>Wedding Details</h2>
+      <div class="details">
+        <div class="card">
+          <h3>📅 Date</h3>
+          <p>20 March 2026</p>
+        </div>
+        <div class="card">
+          <h3>📍 Venue</h3>
+          <p>Grand Palace, Delhi</p>
+        </div>
+        <div class="card">
+          <h3>⏰ Time</h3>
+          <p>7:00 PM onwards</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 💎 GALLERY -->
+    <section class="section fade">
+      <h2>Our Memories</h2>
+      <div class="gallery">
+        <img
+          class="gallery-img"
+          src="https://images.unsplash.com/photo-1519741497674-611481863552"
+          onclick="openPreview(0)"
+        />
+        <img
+          class="gallery-img"
+          src="https://images.unsplash.com/photo-1520854221256-17451cc331bf"
+          onclick="openPreview(1)"
+        />
+        <img
+          class="gallery-img"
+          src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91"
+          onclick="openPreview(2)"
+        />
+        <img
+          class="gallery-img"
+          src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486"
+          onclick="openPreview(3)"
+        />
+      </div>
+    </section>
+
+    <!-- 💑 OUR STORY -->
+    <section class="section fade our-story">
+      <h2>Our Story</h2>
+
+      <div class="story-container">
+        <!-- Boy -->
+        <div class="story-card">
+          <img
+            src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486"
+            alt="Rahul"
+          />
+          <h3>Rahul</h3>
+          <p>"The moment I saw her, I knew my search was over."</p>
+        </div>
+
+        <!-- Heart -->
+        <div class="heart">❤️</div>
+
+        <!-- Girl -->
+        <div class="story-card">
+          <img
+            src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486"
+            alt="Priya"
+          />
+          <h3>Priya</h3>
+          <p>"In him, I found my love, my best friend and my home."</p>
+        </div>
+      </div>
+
+      <!-- 👇 YE TEXT ADD HOGA DIV KE BAAD -->
+      <p class="story-text">
+        Our journey started with a simple hello and turned into a beautiful
+        forever. Together, we laughed, grew, and created memories that will last
+        a lifetime. Now, we are excited to begin this new chapter of our lives
+        together ❤️
+      </p>
+    </section>
+
+    <!-- 💑 LOVE STORY -->
+    <section class="section fade">
+      <h2>Our Love Story ❤️</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>💬 First Meet</h3>
+          <p>We met for the first time in 2022 and instantly connected.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>💖 Relationship</h3>
+          <p>Our friendship turned into love in 2023.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>💍 Engagement</h3>
+          <p>We got engaged in 2025 with family blessings.</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>🎉 Wedding</h3>
+          <p>Now we are starting our forever journey in 2026.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🎉 WEDDING EVENTS -->
+    <section class="section fade">
+      <h2>Wedding Events 💫</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>💍 Engagement</h3>
+          <p>Celebrating the beginning of our forever journey.</p>
+          <p><strong>Date:</strong> 10 March 2026</p>
+        </div>
+
+        <!-- ✅ NEW HALDI EVENT -->
+        <div class="timeline-item">
+          <h3>💛 Haldi Ceremony</h3>
+          <p>A joyful ritual filled with turmeric, laughter, and blessings.</p>
+          <p><strong>Date:</strong> 17 March 2026</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>🌿 Mehendi Ceremony</h3>
+          <p>A day filled with colors, music, and traditions.</p>
+          <p><strong>Date:</strong> 18 March 2026</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>🎶 Sangeet Night</h3>
+          <p>An evening of dance, joy, and celebration.</p>
+          <p><strong>Date:</strong> 19 March 2026</p>
+        </div>
+
+        <div class="timeline-item">
+          <h3>💖 The Wedding</h3>
+          <p>The day we tie the knot and begin our forever.</p>
+          <p><strong>Date:</strong> 20 March 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🗺️ MAP -->
+    <section class="section fade">
+      <h2>Location</h2>
+      <iframe
+        src="https://maps.google.com/maps?q=Delhi&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      ></iframe>
+    </section>
+
+    <!-- RSVP -->
+    <section class="section fade rsvp-section">
+      <h2>RSVP</h2>
+
+      <div class="rsvp-container">
+        <form class="rsvp-form" onsubmit="submitForm(event)">
+          <div class="input-group">
+            <span>👤</span>
+            <input type="text" placeholder="Your Name" required />
+          </div>
+
+          <div class="input-group">
+            <span>👥</span>
+            <input type="number" placeholder="Number of Guests" required />
+          </div>
+
+          <button type="submit" class="btn-primary">
+            Confirm Attendance ✅
+          </button>
+        </form>
+
+        <div class="divider">OR</div>
+
+        <!-- WhatsApp Button -->
+        <button class="btn-whatsapp" onclick="sendWhatsApp()">
+          Confirm via WhatsApp
+        </button>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>Made with ❤️ for our special day</p>
+    </footer>
+
+    <!-- 💌 INVITATION POPUP -->
+    <div id="invitePopup" class="popup">
+      <div class="popup-card">
+        <span class="close-btn" onclick="closePopup()">❌</span>
+
+        <h2>💌 Wedding Invitation</h2>
+        <h1>Rahul ❤️ Priya</h1>
+        <p>You are cordially invited to celebrate our wedding</p>
+
+        <div class="popup-details">
+          <p>📅 20 March 2026</p>
+          <p>📍 Grand Palace, Delhi</p>
+          <p>⏰ 7:00 PM onwards</p>
+        </div>
+
+        <button onclick="closePopup()" class="btn-primary">
+          Open Invitation 🎉
+        </button>
+      </div>
+    </div>
+
+    <!-- 📸 FULLSCREEN IMAGE VIEW -->
+    <!-- 📸 PREMIUM IMAGE VIEW -->
+    <div id="imagePreview" class="image-preview">
+      <span class="close-preview" onclick="closePreview()">❌</span>
+
+      <span class="nav-btn prev" onclick="prevImage()">⬅️</span>
+      <img id="previewImg" src="" />
+      <span class="nav-btn next" onclick="nextImage()">➡️</span>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  </body>
+</html>
